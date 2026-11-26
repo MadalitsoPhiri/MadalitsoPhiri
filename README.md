@@ -1,5 +1,5 @@
 # Madalitso Phiri
-**Full Stack Developer** · 6+ years · React, NestJS, Node.js, React Native
+**Senior Full Stack Engineer** · 6+ years · React, NestJS, Node.js, React Native · AI-native delivery
 
 🌐 **[madalitsophiri.github.io](https://madalitsophiri.github.io)** · 📄 [CV (PDF)](https://madalitsophiri.github.io/assets/Madalitso-Phiri-Resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/madalitso-phiri-1a09b719a/) · 🧰 [Upwork](https://www.upwork.com/freelancers/~014a5ea5e7810e201f)
 
@@ -9,7 +9,7 @@
 
 ## Profile
 
-Full stack developer with **6+ years of experience** (since 2020) building production web apps, React Native mobile apps and the APIs behind them, mostly remotely for startups in Canada and Zambia. I've led development on a customer loyalty platform, led a mobile team through a Swift-to-React-Native rebuild, and split a GIS billing platform into independently deployed products. I own features end to end, from database and API to app store release, and use AI tooling deliberately to move faster without lowering the bar on review.
+Senior full stack engineer with **6+ years** building production web apps, React Native mobile apps and the APIs behind them, including **5 years working remotely for startups in Canada**. I led a mobile team through a Swift-to-React-Native rebuild, led development of a real-time customer loyalty platform, and split a GIS billing platform into independently deployed products on Google Cloud Run. I own features end to end, from database to App Store release, across fintech, real estate, GIS and real-time systems, and run a **Claude Code multi-agent workflow** that ships faster while money, auth, schema and deploy changes stay under my direct review.
 
 ---
 
