@@ -9,14 +9,14 @@
 
 ## Profile
 
-Senior full stack engineer with **6+ years** building production web apps, React Native mobile apps and the APIs behind them, including **5 years working remotely for startups in Canada**. I led a mobile team through a Swift-to-React-Native rebuild, led development of a real-time customer loyalty platform, and split a GIS billing platform into independently deployed products on Google Cloud Run. I own features end to end, from database to App Store release, across fintech, real estate, GIS and real-time systems, and run a **Claude Code multi-agent workflow** that ships faster while money, auth, schema and deploy changes stay under my direct review.
+Senior full stack engineer with **6+ years** building production web apps, React Native mobile apps and the APIs behind them, including **5 years working for Canadian startups**. I led a mobile team through a Swift-to-React-Native rebuild, led development of a real-time customer loyalty platform, and split a GIS billing platform into independently deployed products on Google Cloud Run. I own features end to end, from database to App Store release, across fintech, real estate, GIS and real-time systems, and run a **Claude Code multi-agent workflow** that ships faster while money, auth, schema and deploy changes stay under my direct review.
 
 ---
 
 ## Experience
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://madalitsophiri.github.io/images/logos/kindo-dark.svg"><img src="https://madalitsophiri.github.io/images/logos/kindo.svg" height="30" alt="Kindo" align="top"></picture>&nbsp;&nbsp;<img src="https://madalitsophiri.github.io/images/logos/divider-kindo.svg" height="30" alt="" align="top">&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://madalitsophiri.github.io/images/logos/mapbilling-wordmark-white.svg"><img src="https://madalitsophiri.github.io/images/logos/mapbilling-wordmark.svg" height="37" alt="MapBilling" align="top"></picture><img src="https://madalitsophiri.github.io/images/logos/spacer.svg" width="0" height="42" alt="" align="top"><br>Full Stack Developer · Kindo Advertising Limited
-*Sep 2025 – Present · Remote · Part-time · Zambia*
+*Feb 2026 – Present · Remote · Part-time · Zambia*
 - One of two core developers on **MapBilling**, a GIS-powered platform for water utilities, waste collectors and real estate agencies, with web dashboards, field apps and customer payment apps
 - Split a shared **NestJS** backend and **React** web app into separate water, waste and real estate apps, each with its own **PostgreSQL** database (Prisma) and **Cloud Build** pipeline to **Google Cloud Run**; wrote the per-product data migration tool
 - Built Map Estates features: buyer sales stages, property notes and attachments, and a public **Mapbox** property map with nearby listings and directions
@@ -32,7 +32,7 @@ Senior full stack engineer with **6+ years** building production web apps, React
 - **Live:** [sosticky.io](https://www.sosticky.io)
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://madalitsophiri.github.io/images/logos/bptn-white.svg"><img src="https://madalitsophiri.github.io/images/logos/bptn.svg" height="22" alt="BPTN" align="middle"></picture> &nbsp;<img src="https://madalitsophiri.github.io/images/logos/divider.svg" height="28" alt="" align="middle">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://madalitsophiri.github.io/images/logos/obsidi-white.svg"><img src="https://madalitsophiri.github.io/images/logos/obsidi.svg" height="18" alt="OBSIDI" align="middle"></picture><img src="https://madalitsophiri.github.io/images/logos/spacer.svg" width="0" height="38" alt="" align="top"><br>Full Stack Mobile Developer · BPTN
-*Aug 2022 – Jan 2025 · Remote · Canada*
+*Aug 2022 – Jan 2025 · On-site, then hybrid · Lusaka, Zambia · Canadian company*
 - Built core features of the **OBSIDI** career and mentorship app for iOS and Android (**5K+ downloads**) in **React Native**, using custom hooks to keep logic out of screens
 - Kept the UX consistent across platforms with **styled-components**; cut code duplication by **35%**
 - Coordinated App Store and Google Play releases, release cycles and A/B tests
